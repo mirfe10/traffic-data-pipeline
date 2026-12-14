@@ -208,6 +208,27 @@ süreçlerinin tamamı uçtan uca gerçekleştirilmiştir.
 
 ---
 
+## 📊 Power BI Dashboardları
+
+Proje kapsamında Gold katmanında oluşturulan veri modelleri kullanılarak Power BI üzerinde trafik analiz dashboardları hazırlanmıştır.
+
+Dashboardlar aracılığıyla trafik yoğunluğu, hız değişimleri ve seyahat gecikmeleri farklı boyutlarda incelenebilmektedir.
+
+### Dashboard 1
+
+![Traffic Dashboard 1](assets/dashboard1.png)
+
+### Dashboard 2
+
+![Traffic Dashboard 2](assets/dashboard2.png)
+
+### Dashboard 3
+
+![Traffic Dashboard 3](assets/dashboard3.png)
+
+---
+
+
 ## 💡 Bu Projede Kazanılan Data Engineering Yetkinlikleri
 
 - REST API Entegrasyonu
